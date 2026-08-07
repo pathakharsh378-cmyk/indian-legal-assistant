@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+venv/
+.venv/
+
+# Data & models (large files - track with DVC/Git LFS instead if needed)
+dataset/raw/*
+dataset/processed/*
+!dataset/raw/.gitkeep
+!dataset/processed/.gitkeep
+models/**/*.bin
+models/**/*.pt
+models/**/*.pkl
+saved_models/*
+!saved_models/.gitkeep
+
+# Env / secrets
+.env
+*.env.local
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
